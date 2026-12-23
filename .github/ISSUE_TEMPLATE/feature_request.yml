@@ -1,0 +1,56 @@
+name: Feature Request
+description: Suggest an idea for the shuttle tracking API or mobile client
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a feature! Please fill in the details below.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Explain the problem or need behind your idea.
+      placeholder: Students cannot tell when the next shuttle will arrive.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe what you would like to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Describe any other solutions you have thought about.
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      description: Which part of the project would this change?
+      options:
+        - API
+        - Mobile client
+        - Documentation
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      description: Would you like to help build this feature?
+      options:
+        - label: I am willing to open a Pull Request for this feature
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this request, you agree to follow our Code of Conduct.
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true
